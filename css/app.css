@@ -1,0 +1,232 @@
+/* TODO : Ajoutez vos classes ici. */
+html{
+    --clr-yellow:hsl(45deg,90%,50%);
+    --clr-white: hsl(0deg, 0%, 100%);
+}
+
+.bg-dark-blue{
+    background: hsl(209deg, 40%, 21%);
+}
+
+.bg-yellow{
+    background:var(--clr-yellow);
+}
+
+.bg-white{
+    background: var(--clr-white);
+}
+
+.text-white{
+    color: var(--clr-white);
+}
+
+.text-yellow{
+    color:var(--clr-yellow);
+}
+
+.border-capsule{
+    border-radius: 100px;
+}
+
+
+
+
+
+
+/* Css Resets */
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+    line-height: 1em;
+}
+
+html {
+    font: 16px Open-Sans, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+a, button {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+input, button, textarea, select, label, legend {
+    display: block;
+    width: 100%;
+    font: inherit;
+
+    background: none;
+    border: none;
+    text-align: start;
+}
+
+/* Autres classes utilitaires (fournies pour simplifier). */
+
+.m-1 { margin: 1rem; }
+.m-2 { margin: 2rem; }
+.m-3 { margin: 3rem; }
+.m-4 { margin: 4rem; }
+
+.mx-1 { margin-inline: 1rem; }
+.mx-2 { margin-inline: 2rem; }
+.mx-3 { margin-inline: 3rem; }
+.mx-4 { margin-inline: 4rem; }
+.mx-auto { margin-inline: auto; }
+
+.my-1 { margin-block: 1rem; }
+.my-2 { margin-block: 2rem; }
+.my-3 { margin-block: 3rem; }
+.my-4 { margin-block: 4rem; }
+
+.mb-1 { margin-bottom: 1rem; }
+.mb-2 { margin-bottom: 2rem; }
+.mb-3 { margin-bottom: 3rem; }
+.mb-4 { margin-bottom: 4rem; }
+
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.mt-3 { margin-top: 3rem; }
+.mt-4 { margin-top: 4rem; }
+
+.ms-1 { margin-inline-start: 1rem; }
+.ms-2 { margin-inline-start: 2rem; }
+.ms-3 { margin-inline-start: 3rem; }
+.ms-4 { margin-inline-start: 4rem; }
+
+.me-1 { margin-inline-end: 1rem; }
+.me-2 { margin-inline-end: 2rem; }
+.me-3 { margin-inline-end: 3rem; }
+.me-4 { margin-inline-end: 4rem; }
+
+.p-1 { padding: 1rem; }
+.p-2 { padding: 2rem; }
+.p-3 { padding: 3rem; }
+.p-4 { padding: 4rem; }
+
+.px-1 { padding-inline: 1rem; }
+.px-2 { padding-inline: 2rem; }
+.px-3 { padding-inline: 3rem; }
+.px-4 { padding-inline: 4rem; }
+
+.py-1 { padding-block: 1rem; }
+.py-2 { padding-block: 2rem; }
+.py-3 { padding-block: 3rem; }
+.py-4 { padding-block: 4rem; }
+
+.pt-1 { padding-top: 1rem; }
+.pt-2 { padding-top: 2rem; }
+.pt-3 { padding-top: 3rem; }
+.pt-4 { padding-top: 4rem; }
+
+.pb-1 { padding-bottom: 1rem; }
+.pb-2 { padding-bottom: 2rem; }
+.pb-3 { padding-bottom: 3rem; }
+.pb-4 { padding-bottom: 4rem; }
+
+.ps-1 { padding-inline-start: 1rem; }
+.ps-2 { padding-inline-start: 2rem; }
+.ps-3 { padding-inline-start: 3rem; }
+.ps-4 { padding-inline-start: 4rem; }
+
+.pe-1 { padding-inline-end: 1rem; }
+.pe-2 { padding-inline-end: 2rem; }
+.pe-3 { padding-inline-end: 3rem; }
+.pe-4 { padding-inline-end: 4rem; }
+
+.w-100 { max-width: 100px; }
+.w-200 { max-width: 200px; }
+.w-300 { max-width: 300px; }
+.w-400 { max-width: 400px; }
+.w-500 { max-width: 500px; }
+.w-600 { max-width: 600px; }
+.w-700 { max-width: 700px; }
+.w-800 { max-width: 800px; }
+.w-900 { max-width: 900px; }
+.w-1000 { max-width: 1000px; }
+
+.m-center { margin-inline: auto; }
+.m-start { margin-inline-start: auto; }
+.m-end { margin-inline-end: auto; }
+
+.bg-white { background: #fff; }
+.bg-black { background: #000; }
+
+.hover\:bg-white:hover { background: #fff; }
+.hover\:bg-black:hover { background: #000; }
+.hover\:bg-blue:hover { background: #20364b; }
+.hover\:bg-yellow:hover { background: #fac31b; }
+
+.border-yellow { border: 2px solid #fac31b; }
+.border-top-yellow { border-top: 2px solid #fac31b; }
+.border-bottom-yellow { border-bottom: 2px solid #fac31b; }
+
+
+
+.text-1 { font-size: 1rem; }
+.text-2 { font-size: 2rem; }
+.text-3 { font-size: 3rem; }
+
+.text-black { color: #000; }
+.text-gray { color: #aaa; }
+.text-blue { color: #20364b; }
+
+.hover\:text-white:hover { color: #fff; }
+.hover\:text-black:hover { color: #000; }
+.hover\:text-gray:hover { color: #aaa; }
+.hover\:text-blue:hover { color: #20364b; }
+.hover\:text-yellow:hover { color: #fac31b; }
+
+.text-bold { font-weight: 900; }
+
+.row { 
+    &.center, &.center-x { justify-content: center; }
+    &.center, &.center-y { align-items: center; }
+}
+
+.col { 
+    display: flex;
+    flex-direction: column;
+
+    &.center, &.center-x { align-items: center; }
+    &.center, &.center-y { justify-content: center; }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: auto;
+
+    &.cols-2 { grid-template-columns: repeat(2, auto); }
+    &.cols-3 { grid-template-columns: repeat(3, auto); }
+    &.cols-4 { grid-template-columns: repeat(4, auto); }
+
+    &.center, &.center-x { align-items: center; }
+    &.center, &.center-y { justify-content: center; }
+}
+
+.fill { flex: 1; }
